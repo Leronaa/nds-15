@@ -1,0 +1,30 @@
+{
+  "name": "Toy Story 3 (Europe) (EnFrDeEsItNl) (NDSi Enhanced)",
+  "system": "nds",
+  "file": "toy-story-3-europe-enfrdeesitnl-ndsi-enhanced.zip",
+  "size": 37979246,
+  "md5": "de3367c13d2d74279ab57b831e8e6ea4",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "toy-story-3-europe-enfrdeesitnl-ndsi-enhanced.zip.part000",
+      "size": 10485760,
+      "md5": "2aefba9c3c79b1e569d79d7dc4eb8bb2"
+    },
+    {
+      "name": "toy-story-3-europe-enfrdeesitnl-ndsi-enhanced.zip.part001",
+      "size": 10485760,
+      "md5": "db504b94ebd101bdd656b0bd90b07ad1"
+    },
+    {
+      "name": "toy-story-3-europe-enfrdeesitnl-ndsi-enhanced.zip.part002",
+      "size": 10485760,
+      "md5": "ff9fb1719c20605f096d4d497d699abc"
+    },
+    {
+      "name": "toy-story-3-europe-enfrdeesitnl-ndsi-enhanced.zip.part003",
+      "size": 6521966,
+      "md5": "dbc1f2d571129f6b96972e89a3d9b1f8"
+    }
+  ]
+}

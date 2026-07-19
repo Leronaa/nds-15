@@ -1,0 +1,25 @@
+{
+  "name": "Viewtiful Joe - Double Trouble (Europe)",
+  "system": "nds",
+  "file": "viewtiful-joe-double-trouble-europe.zip",
+  "size": 28377832,
+  "md5": "28f75a2d7700fc5be51e53080099a82f",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "viewtiful-joe-double-trouble-europe.zip.part000",
+      "size": 10485760,
+      "md5": "4537a50a0a2b31bd2b33173e2b68ed17"
+    },
+    {
+      "name": "viewtiful-joe-double-trouble-europe.zip.part001",
+      "size": 10485760,
+      "md5": "bd9d4fdbdc119a8df6fa12d8caed97c0"
+    },
+    {
+      "name": "viewtiful-joe-double-trouble-europe.zip.part002",
+      "size": 7406312,
+      "md5": "ab6c241d32b8118fada19522937ac333"
+    }
+  ]
+}

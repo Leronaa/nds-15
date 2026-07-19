@@ -1,0 +1,25 @@
+{
+  "name": "Yoshis Island DS (Europe) (EnFrDeEsIt) (Rev 1)",
+  "system": "nds",
+  "file": "yoshis-island-ds-europe-enfrdeesit-rev-1.zip",
+  "size": 25103302,
+  "md5": "09ea7c847e6e65f7861bcccadc8e0061",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "yoshis-island-ds-europe-enfrdeesit-rev-1.zip.part000",
+      "size": 10485760,
+      "md5": "0425ab1f50b4a082ad9220b006adcbb2"
+    },
+    {
+      "name": "yoshis-island-ds-europe-enfrdeesit-rev-1.zip.part001",
+      "size": 10485760,
+      "md5": "f7d381e4374c8c65b4b494ad79e4fc4a"
+    },
+    {
+      "name": "yoshis-island-ds-europe-enfrdeesit-rev-1.zip.part002",
+      "size": 4131782,
+      "md5": "6c3af38145b85a6170f934a256824879"
+    }
+  ]
+}

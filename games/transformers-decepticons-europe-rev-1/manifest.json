@@ -1,0 +1,35 @@
+{
+  "name": "Transformers - Decepticons (Europe) (Rev 1)",
+  "system": "nds",
+  "file": "transformers-decepticons-europe-rev-1.zip",
+  "size": 44369133,
+  "md5": "5ae673499d3cfd6e6638e4a67308edd5",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "transformers-decepticons-europe-rev-1.zip.part000",
+      "size": 10485760,
+      "md5": "5538d3087b7ae50eb9b94fc4d937b1e2"
+    },
+    {
+      "name": "transformers-decepticons-europe-rev-1.zip.part001",
+      "size": 10485760,
+      "md5": "fe4e9050edd267439029fdafa65818e9"
+    },
+    {
+      "name": "transformers-decepticons-europe-rev-1.zip.part002",
+      "size": 10485760,
+      "md5": "0df2f51ec777e29d030d026c0da7eb8a"
+    },
+    {
+      "name": "transformers-decepticons-europe-rev-1.zip.part003",
+      "size": 10485760,
+      "md5": "2211fa55da9cd4cab5c184bbf709a9fa"
+    },
+    {
+      "name": "transformers-decepticons-europe-rev-1.zip.part004",
+      "size": 2426093,
+      "md5": "0e1e1d6545e21830ef098d963e83a1de"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Spider-Man - Shattered Dimensions (Europe) (EnFrDeEsIt)",
+  "system": "nds",
+  "file": "spider-man-shattered-dimensions-europe-enfrdeesit.zip",
+  "size": 40615413,
+  "md5": "733722a4ea5d0e4e44c70c798873bb98",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "spider-man-shattered-dimensions-europe-enfrdeesit.zip.part000",
+      "size": 10485760,
+      "md5": "032e619f5528880cc0a743e297bf45e8"
+    },
+    {
+      "name": "spider-man-shattered-dimensions-europe-enfrdeesit.zip.part001",
+      "size": 10485760,
+      "md5": "79d61f327cc3ded335671693cd03d0f9"
+    },
+    {
+      "name": "spider-man-shattered-dimensions-europe-enfrdeesit.zip.part002",
+      "size": 10485760,
+      "md5": "349c0a47969d7df28efdbdbfe55d5394"
+    },
+    {
+      "name": "spider-man-shattered-dimensions-europe-enfrdeesit.zip.part003",
+      "size": 9158133,
+      "md5": "ee50d14325d79f4f3bec2a81dc5e6a31"
+    }
+  ]
+}

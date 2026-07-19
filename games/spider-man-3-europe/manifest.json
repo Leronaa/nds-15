@@ -1,0 +1,30 @@
+{
+  "name": "Spider-Man 3 (Europe)",
+  "system": "nds",
+  "file": "spider-man-3-europe.zip",
+  "size": 39233656,
+  "md5": "1089ad84b8b66f52d8d80eaa4e0312db",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "spider-man-3-europe.zip.part000",
+      "size": 10485760,
+      "md5": "ed2c7aa39f55825f5e45b376c5101d3a"
+    },
+    {
+      "name": "spider-man-3-europe.zip.part001",
+      "size": 10485760,
+      "md5": "b7386fafdb9089ccb7067320b492e607"
+    },
+    {
+      "name": "spider-man-3-europe.zip.part002",
+      "size": 10485760,
+      "md5": "953b3282fdae14c6d8cafc355cc0160e"
+    },
+    {
+      "name": "spider-man-3-europe.zip.part003",
+      "size": 7776376,
+      "md5": "24a99a284f57be59e8b097e70eb017ec"
+    }
+  ]
+}

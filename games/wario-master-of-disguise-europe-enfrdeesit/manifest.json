@@ -1,0 +1,35 @@
+{
+  "name": "Wario - Master of Disguise (Europe) (EnFrDeEsIt)",
+  "system": "nds",
+  "file": "wario-master-of-disguise-europe-enfrdeesit.zip",
+  "size": 42688370,
+  "md5": "639045869196ed4870b32b7ade5c70ac",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "wario-master-of-disguise-europe-enfrdeesit.zip.part000",
+      "size": 10485760,
+      "md5": "3c8f2e693579a7c447495e764f1dfcd7"
+    },
+    {
+      "name": "wario-master-of-disguise-europe-enfrdeesit.zip.part001",
+      "size": 10485760,
+      "md5": "e7df70d17215a4d93cd309a372c3bdd6"
+    },
+    {
+      "name": "wario-master-of-disguise-europe-enfrdeesit.zip.part002",
+      "size": 10485760,
+      "md5": "01a4b8c408a0c9cb1d79c29a01e0e142"
+    },
+    {
+      "name": "wario-master-of-disguise-europe-enfrdeesit.zip.part003",
+      "size": 10485760,
+      "md5": "94583797dbff000cccaccb36695ee9a7"
+    },
+    {
+      "name": "wario-master-of-disguise-europe-enfrdeesit.zip.part004",
+      "size": 745330,
+      "md5": "b7cea789beb70104b88212a7405efb66"
+    }
+  ]
+}

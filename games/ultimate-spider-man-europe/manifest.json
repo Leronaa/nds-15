@@ -1,0 +1,40 @@
+{
+  "name": "Ultimate Spider-Man (Europe)",
+  "system": "nds",
+  "file": "ultimate-spider-man-europe.zip",
+  "size": 56091404,
+  "md5": "5bc49edf21a97c2e4ecba9b8c1372cf1",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "ultimate-spider-man-europe.zip.part000",
+      "size": 10485760,
+      "md5": "72f018e97515d240af8fac718c5953e8"
+    },
+    {
+      "name": "ultimate-spider-man-europe.zip.part001",
+      "size": 10485760,
+      "md5": "ad103b9c4056136da7d596de1477b765"
+    },
+    {
+      "name": "ultimate-spider-man-europe.zip.part002",
+      "size": 10485760,
+      "md5": "b780406ebd9e4f2f7848364651c7c668"
+    },
+    {
+      "name": "ultimate-spider-man-europe.zip.part003",
+      "size": 10485760,
+      "md5": "385946ce4e66e66a991387bc16990170"
+    },
+    {
+      "name": "ultimate-spider-man-europe.zip.part004",
+      "size": 10485760,
+      "md5": "66a825a3ffd0ad55b5cdbbf9a57ba7c4"
+    },
+    {
+      "name": "ultimate-spider-man-europe.zip.part005",
+      "size": 3662604,
+      "md5": "d76d9d07dc3c498499df35e906e20efe"
+    }
+  ]
+}

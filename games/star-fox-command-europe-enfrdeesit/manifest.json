@@ -1,0 +1,35 @@
+{
+  "name": "Star Fox Command (Europe) (EnFrDeEsIt)",
+  "system": "nds",
+  "file": "star-fox-command-europe-enfrdeesit.zip",
+  "size": 42315705,
+  "md5": "b8adfdd86b6298efbba14a1a3249f0b7",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "star-fox-command-europe-enfrdeesit.zip.part000",
+      "size": 10485760,
+      "md5": "b4dcd51dbc57847dc45b29156e79fab3"
+    },
+    {
+      "name": "star-fox-command-europe-enfrdeesit.zip.part001",
+      "size": 10485760,
+      "md5": "c575fd88da10b554b71ba79b8b50a409"
+    },
+    {
+      "name": "star-fox-command-europe-enfrdeesit.zip.part002",
+      "size": 10485760,
+      "md5": "788f6ffd2f6a89c8d0c6c60eb571ae96"
+    },
+    {
+      "name": "star-fox-command-europe-enfrdeesit.zip.part003",
+      "size": 10485760,
+      "md5": "69a816b7cbec7433d6a6c92340d81d97"
+    },
+    {
+      "name": "star-fox-command-europe-enfrdeesit.zip.part004",
+      "size": 372665,
+      "md5": "eea80042e2cf96cf93d7d74d530665cf"
+    }
+  ]
+}
